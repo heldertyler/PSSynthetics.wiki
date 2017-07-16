@@ -1,3 +1,3 @@
 Welcome to the PSSynthetics wiki!
 How to Create Transaction Files
- - HOW TO: Create XML Transaction 
+ - [[Creating Transactions| https://github.com/heldertyler/PSSynthetics/wiki/Creating-XML-Transaction-Files]]
