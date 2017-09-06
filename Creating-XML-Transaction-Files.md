@@ -27,13 +27,11 @@
 
 This module is still in its infancy so I am sure there are still some actions that currently can't be performed. Most browser actions and some interacting with web page actions are available for use which should allow you to perform most transactions. There is still functionality that need to be added but that will be done over time. The basic subchilds of a step are the following:
 
-1. Step number is used to make the xml file easier to read and is used in the object that is outputted at the end
-2. Action is what "action" you want to perform in the web browser
-3. Description is used to briefly describe what this step is doing, like step number this information is also included in the results
+1. Action is what "action" you want to perform in the web browser
+2. Description is used to briefly describe what this step is doing, like step number this information is also included in the results
 
 ```
 <Step>
-	<stepNumber></stepNumber>
 	<action>back</action>
 	<description>Go Back One Page</description>
 </Step>
@@ -42,7 +40,6 @@ The "back" step is used for going back to the previous page.
 
 ```
 <Step>
-	<stepNumber></stepNumber>
 	<action>forward</action>
 	<description>Go Forward One Page</description>
 </Step>
@@ -52,7 +49,6 @@ The forward step is used to go forward one page. This step does nothing if there
 
 ```
 <Step>
-	<stepNumber></stepNumber>
 	<action>Refresh</action>
 	<description>Refresh Web Page</description>
 </Step>
@@ -62,7 +58,6 @@ The "refresh" step is used to refresh the web page.
 
 ```
 <Step>
-	<stepNumber></stepNumber>
 	<action>get_location_name</action>
 	<description>Gets the Webpage Name of Current Page</description>
 </Step>
@@ -71,7 +66,6 @@ The "get_location_name" step is used to get the title of the current web page
 
 ```
 <Step>
-	<stepNumber></stepNumber>
 	<action>get_location_url</action>
 	<description>Gets URL from Address Bar on Current Page</description>
 </Step>
@@ -80,7 +74,6 @@ The "get_location_url" step is used to get the URL that is currently in the URL 
 
 ```
 <Step>
-	<stepNumber></stepNumber>
 	<action>get_cookie</action>
 	<description>Get cookies used on page</description>
 </Step>
@@ -89,7 +82,6 @@ The "get_cookie" step is used to get any cookies for the page you are on. Useful
 
 ```
 <Step>
-	<stepNumber></stepNumber>
 	<action>set_cookie</action>
 	<value></value>
 	<description>Add a value into cookie</description>
@@ -99,7 +91,6 @@ The "set_cookie" step is used to add a custom cookie value into the cookie for t
 
 ```
 <Step>
-	<stepNumber></stepNumber>
 	<action>get_page_title</action>
 	<description>Get the internet explorer tab tile for current page</description>
 </Step>
@@ -108,7 +99,6 @@ The "get_page_title" is used to get the title of the tab for the current web pag
 
 ```
 <Step>
-	<stepNumber></stepNumber>
 	<action>set_page_title</action>
 	<value></value>
 	<description>Allows you to set a new page title for current page</description>
@@ -118,7 +108,6 @@ The "set_page_title" allows you to set a custom title for the current page.
 
 ```
 <Step>
-	<stepNumber></stepNumber>
 	<action>navigate</action>
 	<url></url>
 	<description>Navigate to what ever URL is provided</description>
@@ -128,7 +117,6 @@ The "navigate" step is used to tell the browser which URL you would like the bro
 
 ```
 <Step>
-	<stepNumber></stepNumber>
 	<action>validate_text</action>
 	<value></value>
 	<description>Validate that what ever provided string is on the page</description>
@@ -138,7 +126,6 @@ The "validate_text" step is used for validating if a given string of text exists
 
 ```
 <Step>
-	<stepNumber></stepNumber>
 	<action>click_element_by_tag_name</action>
 	<tag></tag>
 	<id></id>
@@ -149,7 +136,6 @@ The "click_element_by_tag_name" is used to perform the "click" method on the spe
 
 ```
 <Step>
-	<stepNumber></stepNumber>
 	<action>click_element_by_id</action>
 	<element></element>
 	<description>Perform the click method on specified element id</description>
@@ -159,7 +145,6 @@ The "click_element_by_id" step is used to perform the "click" method on the spec
 
 ```
 <Step>
-	<stepNumber></stepNumber>
 	<action>set_element_by_id</action>
 	<element></element>
 	<value></value>
@@ -170,7 +155,6 @@ The "set_element_by_id" is used to set a value for a given element id. This step
 
 ```
 <Step>
-	<stepNumber></stepNumber>
 	<action>set_element_by_tag_name</action>
 	<tag></tag>
 	<id></id>
