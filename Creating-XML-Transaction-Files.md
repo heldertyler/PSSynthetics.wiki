@@ -12,11 +12,6 @@
 		<created_by></created_by>
 	</Meta>
 	<Configuration>
-		<internetExplorerSettings>
-			<enable_ui>true</enable_ui> <!--true or false-->
-			<enable_full_screen>true</enable_full_screen> <!--true or false-->
-			<enable_address_bar>true</enable_address_bar> <!--true or false-->
-		</internetExplorerSettings>
 		<Step>
 		</Step>
 	</Configuration>
@@ -109,7 +104,7 @@ The "set_cookie" step is used to add a custom cookie value into the cookie for t
 	<description>Get the internet explorer tab tile for current page</description>
 </Step>
 ```
-The "get_page_tile" is used to get the title of the tab for the current web page.
+The "get_page_title" is used to get the title of the tab for the current web page.
 
 ```
 <Step>
